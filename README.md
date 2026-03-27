@@ -15,7 +15,9 @@ The MCP can be tested with the command `uv run server.py test`. That commands de
 
 ## Setup this
 
-To add the MCP server to a workspace, cd to that workspace and run `storecode mcp add snowflake-explorer --scope user -- uv --directory [path to MCP] run server.py`
+Clone the repo to somewhere on your computer. It uses `uv`, so you may have to install that https://docs.astral.sh/uv/getting-started/installation/.
+
+Add the MCP server to a workspace by cd-ing to that workspace and run `storecode mcp add snowflake-explorer --scope user -- uv --directory [path to MCP] run server.py`
 Then the MCP will be added to `[workspace]]\.storecode\claude-config\.claude.json`
 
 Example of `.claude.json` MCP config
