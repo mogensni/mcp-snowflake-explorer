@@ -1,0 +1,11 @@
+[project]
+name = "stb-sam-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp[dev]>=3.1.1",
+    "mcp[cli]>=1.26.0",
+    "snowflake-connector-python[secure-local-storage]>=4.3.0",
+]
