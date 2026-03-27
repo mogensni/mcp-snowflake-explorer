@@ -1,5 +1,3 @@
-# The MCP has been added in the C:\Users\KU0\git-repos\stb-damp-sam\.storecode\claude-config\.claude.json
-
 import re
 import sys
 from typing import Literal, TypedDict
