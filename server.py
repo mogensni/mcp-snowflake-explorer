@@ -4,7 +4,7 @@ from typing import Literal, TypedDict
 from mcp.server.fastmcp import FastMCP
 import snowflake.connector
 
-user = 'mogens.nielsen@storebrand.no'
+user = 'your email'
 authenticator = 'externalbrowser'
 account = 'cb20535.west-europe.azure'
 warehouse = 'dev_transforming_sam_wh'
